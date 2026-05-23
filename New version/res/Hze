@@ -1,0 +1,304 @@
+20:11358 AOSP rastermill
+11389:11361 Abseil
+22783:11358 Android Date and Time Picker
+34167:16008 Android SDK Platforms
+50204:11357 Android Settings Library
+61609:10148 AndroidX Compose ui tooling preview library
+71787:10692 AndroidX Core Performance
+82517:10695 AndroidX activity compose library
+93246:10695 AndroidX activity ktx library
+103971:10695 AndroidX activity library
+114711:10695 AndroidX animated vectordrawable library
+125451:10691 AndroidX annotation experimental library
+136174:10695 AndroidX annotation library
+146900:10695 AndroidX appcompat library
+157636:10693 AndroidX appcompat resources library
+168374:10693 AndroidX appsearch builtin_types library
+179098:10695 AndroidX appsearch library
+189841:10693 AndroidX appsearch platform_storage library
+200580:10694 AndroidX architecture core common library
+211321:10694 AndroidX architecture core runtime library
+222049:10694 AndroidX architecture library
+232784:10694 AndroidX asynclayoutinflater library
+243508:10695 AndroidX autofill library
+254234:10695 AndroidX biometric library
+264966:10692 AndroidX biometric stubs library
+275687:10695 AndroidX browser library
+286417:10693 AndroidX camera common library
+297143:10695 AndroidX camera core library
+307890:10692 AndroidX camera featurecombinationquery library
+318620:10695 AndroidX camera lifecycle library
+329349:10694 AndroidX camera video library
+340076:10692 AndroidX camera view library
+350812:10692 AndroidX camera viewfinder core library
+361538:10694 AndroidX camera2 base library
+372264:10693 AndroidX camerapipe library
+382986:10693 AndroidX car app library
+393709:10695 AndroidX cardview library
+404440:10695 AndroidX collection ktx library
+415167:10695 AndroidX collection library
+425906:10175 AndroidX compose animation core library
+436120:10175 AndroidX compose animation library
+446335:10175 AndroidX compose foundation library
+456550:10175 AndroidX compose icons core library
+466769:10175 AndroidX compose icons extended library
+476980:10175 AndroidX compose layout library
+487193:10175 AndroidX compose livedata library
+497406:10695 AndroidX compose material library
+508149:10173 AndroidX compose material3 adaptive library
+518361:10695 AndroidX compose material3 library
+529092:10175 AndroidX compose retain library
+539303:10695 AndroidX compose ripple library
+550046:10173 AndroidX compose runtime annotation library
+560256:10695 AndroidX compose runtime library
+570989:10175 AndroidX compose saveable library
+581211:10147 AndroidX compose text google fonts library
+591404:10175 AndroidX compose ui android stubs library
+601620:10175 AndroidX compose ui geometry library
+611836:10175 AndroidX compose ui graphics library
+622043:10175 AndroidX compose ui library
+632255:10175 AndroidX compose ui text library
+642467:10175 AndroidX compose ui unit library
+652679:10175 AndroidX compose ui util library
+662901:10173 AndroidX compose window_size_class library
+673118:10695 AndroidX concurrent futures ktx library
+683853:10695 AndroidX concurrent futures library
+694594:10694 AndroidX constraintlayout compose library
+705331:10694 AndroidX constraintlayout core library
+716063:10694 AndroidX constraintlayout library
+726796:10695 AndroidX coordinatorlayout library
+737534:10173 AndroidX core backported fixes library
+747737:10695 AndroidX core ktx library
+758458:10695 AndroidX core library
+769188:10113 AndroidX core viewtree library
+779334:10692 AndroidX credentials library
+790061:10695 AndroidX cursoradapter library
+800788:10695 AndroidX customview library
+811532:10695 AndroidX customview poolingcontainer library
+822263:10692 AndroidX datastore core library
+832992:10694 AndroidX datastore guava library
+843717:10694 AndroidX datastore library
+854453:10694 AndroidX datastore migrations library
+865181:10695 AndroidX documentfile library
+875910:10695 AndroidX drawerlayout library
+886643:10695 AndroidX dynamicanimation library
+897370:27410 AndroidX emoji base library
+924813:10693 AndroidX emoji2 base library
+935547:10693 AndroidX emoji2 emoji picker library
+946281:10693 AndroidX emoji2 views_helper library
+957009:10695 AndroidX exifinterface library
+967742:10695 AndroidX fragment compose library
+978471:10693 AndroidX fragment ktx library
+989194:10695 AndroidX fragment library
+999926:10693 AndroidX graphics shapes library
+1010673:10693 AndroidX hilt lifecycle viewmodel compose library
+1021412:10693 AndroidX hilt lifecycle viewmodel library
+1032150:10693 AndroidX hilt navigation compose library
+1042880:10693 AndroidX hilt navigation library
+1053607:10693 AndroidX interpolator library
+1064335:10695 AndroidX legacy coreui library
+1075068:10695 AndroidX legacy coreutils library
+1085802:10695 AndroidX legacy preference library
+1096529:10695 AndroidX legacy v13 library
+1107255:10695 AndroidX legacy v4 library
+1117986:10694 AndroidX lifecycle base library
+1128724:10694 AndroidX lifecycle common java8 library
+1139456:10694 AndroidX lifecycle common library
+1150192:10694 AndroidX lifecycle extensions library
+1160935:10693 AndroidX lifecycle livedata core ktx library
+1171672:10693 AndroidX lifecycle livedata ktx library
+1182405:10694 AndroidX lifecycle livedata library
+1193143:10694 AndroidX lifecycle livedatacore library
+1203876:10694 AndroidX lifecycle process library
+1214617:10140 AndroidX lifecycle runtime compose library
+1224800:10694 AndroidX lifecycle runtime ktx library
+1235533:10694 AndroidX lifecycle runtime library
+1246266:10694 AndroidX lifecycle service library
+1257009:10694 AndroidX lifecycle viewmodel compose library
+1267748:10694 AndroidX lifecycle viewmodel ktx library
+1278483:10694 AndroidX lifecycle viewmodel library
+1289229:10693 AndroidX lifecycle viewmodel savedstate library
+1299950:10695 AndroidX loader library
+1310688:10693 AndroidX localbroadcastmanager library
+1321413:10695 AndroidX media base library
+1332141:10693 AndroidX mediarouter library
+1342877:10693 AndroidX navigation common ktx library
+1353609:10693 AndroidX navigation common library
+1364342:10694 AndroidX navigation compose library
+1375077:10693 AndroidX navigation fragment library
+1385814:10693 AndroidX navigation runtime ktx library
+1396547:10693 AndroidX navigation runtime library
+1407285:10693 AndroidX navigationevent compose library
+1418015:10693 AndroidX navigationevent library
+1428743:10695 AndroidX paging common library
+1439474:10694 AndroidX paging compose library
+1450204:10695 AndroidX paging runtime library
+1460928:10695 AndroidX palette library
+1471658:10695 AndroidX percentlayout library
+1482385:10695 AndroidX preference library
+1493107:10695 AndroidX print library
+1503854:10174 AndroidX privacysandbox adservices java library
+1514075:10174 AndroidX privacysandbox adservices library
+1524287:10695 AndroidX profileinstaller library
+1535021:10695 AndroidX recyclerview base library
+1545749:10694 AndroidX room common library
+1556478:10695 AndroidX room compiler library
+1567205:10695 AndroidX room guava library
+1577930:10693 AndroidX room ktx library
+1588659:10695 AndroidX room migration library
+1599388:10695 AndroidX room runtime library
+1610117:10695 AndroidX room rxjava2 library
+1620852:10693 AndroidX savedstate compose library
+1631577:10689 AndroidX savedstate library
+1642314:10694 AndroidX security app_authenticator library
+1653047:10695 AndroidX slidingpanelayout library
+1663780:10691 AndroidX sqlite framework library
+1674499:10695 AndroidX sqlite library
+1685231:10693 AndroidX startup runtime library
+1695964:10695 AndroidX swiperefreshlayout library
+1706692:10694 AndroidX tracing ktx library
+1717415:10694 AndroidX tracing library
+1728141:10691 AndroidX transition library
+1738856:10695 AndroidX v7 library
+1749592:10693 AndroidX vectordrawable base library
+1760326:10695 AndroidX versionedparcelable library
+1771052:10695 AndroidX viewpager library
+1781779:10695 AndroidX viewpager2 library
+1792507:10693 AndroidX window core library
+1803244:10694 AndroidX window extensions core library
+1813977:10695 AndroidX window extensions library
+1824705:10695 AndroidX window java library
+1835428:10695 AndroidX window library
+1846161:10173 AndroidX work runtime ktx library
+1856368:10173 AndroidX work runtime library
+1866576:10689 AndroidX xr projected  library
+1877307:10693 AndroidX xr projected binding library
+1888033:10689 AndroidX xr runtime  library
+1898766:10689 AndroidX xr runtime interfaces  library
+1909497:10690 AndroidX xr runtime manifest  library
+1920227:10689 AndroidX xr runtime openxr  library
+1930935:1096 Animal Sniffer
+1932056:11357 Apache Commons Codec
+1943437:11359 Apache Commons Lang
+1954830:1892 Checker Framework Annotations
+1956736:11358 Conscrypt
+1968105:330520 Cronet
+2298636:11358 Dagger
+2310010:11357 Error Prone
+2321380:11336 Espresso
+2332730:12539 ExoPlayer
+2345291:11358 FasterXML Jackson
+2356672:12722 FasterXML Jackson2
+2369407:15355 Filament
+2384775:11357 Firebase
+2396148:11358 FlatBuffers
+2407518:5817 Fuchsia
+2413345:14880 Glide
+2428265:11356 Google APIs Client Library for Java
+2439637:11358 Google Auto
+2451023:11357 Google HTTP Java Client
+2462389:13092 Gson
+2475496:11358 Guava JDK5
+2486869:11362 Guava JDK7
+2498241:11370 Guice
+2509627:11359 HighwayHash
+2520996:37514 ICU4J
+2558528:11362 Inject Common
+2569901:81008 J2ObjC
+2650921:11358 JSR 250
+2662291:1602 JSR 305
+2663905:11365 JSR 330
+2675283:11358 JSpecify
+2686660:11357 Jakarta Inject
+2698034:11358 Joda-Convert
+2709406:11358 Joda-Time
+2720790:11307 JsInterop Annotations
+2732108:28564 Kotlin
+2760694:11357 Kotlin coroutines
+2772062:11356 Lottie
+2783454:11358 Material Components for Android
+2794823:11358 OkHttp
+2806190:11358 Okio
+2817563:11358 OpenCensus
+2828942:11357 PerfMark library
+2840320:1732 Protocol Buffers
+2842083:1479 Protocol Buffers for Go v2
+2843592:1732 Protocol Buffers for Java
+2845340:11358 SVG Android
+2856725:11358 SafeParcelable library
+2868108:11357 Setup Compat library
+2879490:11357 Setup Design library
+2890860:11360 TCMalloc
+2902235:13575 TensorFlow
+2915838:11419 TensorFlow Lite Support
+2927266:11358 Tink
+2938633:12527 Yoga
+2951170:13320 ZXing
+2964522:11357 accompanist_drawablepainter
+2975897:11342 amp_validator
+2987251:11358 android
+2998633:10695 android_annotations
+3009346:11358 android_build
+3020719:11361 androidsvg
+3032091:10695 apksig
+3042801:11341 app_remote
+3054158:12429 attestation
+3066609:11358 auto_value_parcel
+3077978:11358 backup
+3089368:11357 better_link_movement_method
+3100737:10687 car_lib
+3111443:11358 car_rotary_lib
+3122828:1036 checker_framework_util
+3123880:1558 chrome_sync
+3125461:11357 djinni_support_lib
+3136833:11357 downloader
+3148206:694 esm_vecmath
+3148923:1090 fast_double_parser
+3150021:11358 fcp
+3161391:11358 flexbox
+3172763:11358 gRPC Java
+3184141:11357 gRPC for Kotlin
+3195531:11356 garmin_ciq_companion_app_sdk
+3206909:1448 google_api_common
+3208386:11357 google_oauth_java_client
+3219779:11358 googlemaps_android_maps_compose
+3231169:11358 googlemaps_android_maps_ktx
+3242561:11358 googlemaps_android_maps_utils
+3253935:11357 grpc_okhttp
+3265306:11358 gsfclient
+3276676:94924 impress
+3371620:11341 interapp_client
+3382970:11358 java
+3394349:9116 java_annotations
+3403480:1214 javaxdelta
+3404707:1458 jni_zero
+3406175:1101 jsoup
+3407287:1732 kotlin
+3409040:11356 kotlinx_atomicfu
+3420422:11356 kotlinx_serialization
+3431788:11357 litho
+3443154:11357 main
+3454531:11358 mapsexperiences
+3465902:11357 math (1)
+3477284:9140 mediapc_requirements
+3486447:11357 mobiledatadownload
+3497819:10737 objectsize
+3508587:11358 okhttp3_obsoleteurlfactory
+3519957:11358 okhttp4
+3531338:11358 open_location_code
+3542709:9217 p2putils
+3551942:11357 permissions
+3563315:11357 placeholder
+3574699:11358 program_image_remapper
+3586105:11358 renderscript_intrinsics_replacement_toolkit
+3597478:11311 rxandroid2
+3608801:11358 rxjava2
+3620171:1337 shimmer
+3621518:11460 slf4j
+3632992:11358 splitfile
+3644373:11341 spotify_app_remote
+3655735:11341 spotify_auth_lib
+3667100:11356 text_layout_builder
+3678475:1524 threeten_extra
+3680019:11326 tombstone_proto
+3691361:1825 tz database
